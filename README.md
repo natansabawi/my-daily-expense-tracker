@@ -1,30 +1,52 @@
 # My Daily Expense Tracker
 
-A simple console (CLI) expense tracker written in Dart. Built for Week 1 Dart fundamentals practice.
+## About the Project
+
+My Daily Expense Tracker is a simple console-based application
+developed using Dart as part of the BeXpert Week One Project.
+
+The application helps a student track personal expenses,
+calculate total spending, monitor the remaining budget,
+identify the most expensive expense, and check budget status.
 
 ## Features
-- ➕ Add an expense (amount, category, description)
-- 📋 View all expenses
-- 🔍 Filter expenses by category
-- 💰 View total spending
-- 📊 Category breakdown
-- 🗑️ Delete an expense
-- 💾 Auto-save to a JSON file (`data/expenses.json`)
 
-## Concepts demonstrated
-Variables & data types, functions, classes & constructors, lists & maps, `fold`/`where`, control flow, null safety, async/await, file I/O, JSON, `DateTime`, string interpolation.
+- Stores student information and initial budget.
+- Records daily expenses and their amounts.
+- Calculates total and average expenses.
+- Calculates the remaining budget.
+- Identifies the most expensive expense.
+- Checks whether the student is within or over budget.
+- Displays a complete expense report in the console.
 
-## Getting started
-```bash
-dart pub get
-dart run
-```
+## Technologies Used
 
-## Project structure
-```
-my_daily_expense_tracker/
-├── bin/main.dart        # entry point + menu
-├── lib/expense.dart     # Expense model
-├── lib/tracker.dart     # ExpenseTracker logic
-└── test/                # (add your own tests)
-```
+- Dart Programming Language
+
+## Dart Concepts Demonstrated
+
+- Variables and Null Safety
+- Operators and String Interpolation
+- Conditions
+- Functions and Parameters
+- Lists, Maps, and Sets
+- Loops and Iteration
+
+## How to Run the Project
+
+1. Make sure Dart SDK is installed on your computer.
+2. Clone or download this repository.
+3. Open the project folder in your code editor.
+4. Open the terminal and run:
+
+   dart run main.dart
+
+5. View the expense report in the console.
+
+## Author
+
+Natnael Ytbarek
+
+## Project
+
+BeXpert - Dart Programming Fundamentals
