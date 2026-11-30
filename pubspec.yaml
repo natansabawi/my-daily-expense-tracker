@@ -1,0 +1,17 @@
+name: my_daily_expense_tracker
+description: A console-based daily expense tracker built with Dart fundamentals. Record, view, filter, and summarize daily expenses with JSON persistence, budget alerts, and CSV export.
+version: 1.0.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
+
+executables:
+  my_daily_expense_tracker: main

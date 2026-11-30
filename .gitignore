@@ -1,0 +1,11 @@
+# Generated files
+.dart_tool/
+.packages
+pubspec.lock
+build/
+
+# Runtime data
+data/
+expenses.json
+expenses.csv
+*.log
